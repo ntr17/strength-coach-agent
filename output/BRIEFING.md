@@ -1,4 +1,4 @@
-# BRIEFING — 2026-12-31
+# BRIEFING — 2027-01-01
 Week 11/30 (Block 3) | 30-Week Strength
 
 ## Strength Trajectory
